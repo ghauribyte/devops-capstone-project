@@ -18,7 +18,7 @@ spec:
         - name: icr
       containers:
         - name: accounts
-          image: us.icr.io/sn-labs-ghaurinoorud/accounts:1
+          image: IMAGE_NAME_HERE
           ports:
             - containerPort: 8080
               protocol: TCP
