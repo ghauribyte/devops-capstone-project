@@ -1,3 +1,7 @@
+# devops-capstone-project
+
+Customer Accounts Microservice for an e-commerce platform. Provides a Python Flask-based REST API to create, read, update, delete, and list customer accounts.
+
 # DevOps Capstone Template
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
